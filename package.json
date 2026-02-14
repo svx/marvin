@@ -1,4 +1,9 @@
 {
+  "scripts": {
+    "dev": "bun --cwd web run dev",
+    "build": "bun --cwd web run build",
+    "start": "bun --cwd web run start"
+  },
   "dependencies": {},
   "devDependencies": {
     "vitepress-plugin-llms": "^1.10.0"
